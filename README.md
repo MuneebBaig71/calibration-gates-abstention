@@ -1,4 +1,4 @@
-# Modular Prompt Optimization Framework
+# Calibration Gates Abstention
 
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -6,7 +6,11 @@
 [![Code style: black](https://img.shields.io/badge/code%20style-black-000000.svg)](https://github.com/psf/black)
 [![Imports: isort](https://img.shields.io/badge/%20imports-isort-%231674b1?style=flat&labelColor=ef8336)](https://pycqa.github.io/isort/)
 
-A framework for evaluating modular combinations of prompt optimization techniques on LLM hallucination reduction. Designed for systematic experimentation with comprehensive evaluation metrics.
+Experiment code for the working paper **"Calibration Gates Abstention"**, which tests whether prompting an LLM to abstain ("I don't know") reduces hallucination on the SimpleQA benchmark.
+
+**Key finding:** prompt-based abstention only reduces hallucination when the underlying model is already well calibrated. For poorly calibrated models, abstention prompts mostly trade correct answers for refusals.
+
+The code is a modular framework for combining prompt optimization techniques (Chain-of-Thought, Chain-of-Verification, Expert Persona, Uncertainty Quantification) and scoring them on correct / incorrect / abstained answers.
 
 ## Features
 
